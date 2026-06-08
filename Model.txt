@@ -1,0 +1,32 @@
+﻿AlinaBitkova.SupportTicketSystem/
+│
+├── AlinaBitkova.Api/                          # REST API проект
+│   ├── Controllers/
+│   │   └── RequestsController.cs              # Контроллер для обработки HTTP запросов
+│   ├── Models/
+│   │   ├── Request.cs                         # Модель заявки (свойства, методы)
+│   │   └── RequestStatus.cs                   # Перечисление статусов (New, InProgress, Resolved, Cancelled)
+│   ├── Repositories/
+│   │   ├── IRequestRepository.cs              # Интерфейс репозитория
+│   │   └── JsonRequestRepository.cs           # Реализация для работы с JSON файлом
+│   ├── Services/
+│   │   ├── IRequestService.cs                 # Интерфейс сервиса (бизнес-логика)
+│   │   └── RequestService.cs                  # Реализация сервиса с валидацией
+│   ├── Data/
+│   │   └── requests.json                      # Файл для хранения заявок
+│   ├── Program.cs                             # Точка входа, настройка DI и CORS
+│   └── appsettings.json                       # Конфигурация приложения
+│
+├── AlinaBitkova.WinForms/                     # WinForms клиент
+│   ├── Forms/
+│   │   ├── MainForm.cs                        # Главная форма (список заявок)
+│   │   ├── CreateRequestForm.cs               # Форма создания заявки
+│   │   └── EditRequestForm.cs                 # Форма редактирования заявки
+│   ├── Models/
+│   │   └── Request.cs                         # Модель заявки для клиента
+│   ├── Services/
+│   │   └── ApiClient.cs                       # HTTP клиент для работы с REST API
+│   ├── Program.cs                             # Точка входа WinForms
+│   └── App.config                             # Конфигурация клиента
+│
+└── AlinaBitkova.sln                           # Файл решения

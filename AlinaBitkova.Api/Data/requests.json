@@ -1,0 +1,38 @@
+[
+  {
+    "Id": "97d7da33-4042-44e1-8ba8-e6a3d1f7250b",
+    "Title": "Проблемы с ПО",
+    "Description": "Не могу обновить систему",
+    "AuthorName": "Никита",
+    "AuthorEmail": "Jhda@yandex.ru",
+    "PhoneNumber": "",
+    "CreatedAt": "2026-06-08T07:25:29.6169022+03:00",
+    "Status": "New",
+    "Priority": "Normal",
+    "SupportResponse": ""
+  },
+  {
+    "Id": "e1a29b54-20db-47c0-a312-166921f2ea13",
+    "Title": "Проблемы с разработкой",
+    "Description": "Не работает код",
+    "AuthorName": "Саша",
+    "AuthorEmail": "Salatik03@gmail.com",
+    "PhoneNumber": "88005553535",
+    "CreatedAt": "2026-06-08T08:36:07.8715922+03:00",
+    "Status": "New",
+    "Priority": "Normal",
+    "SupportResponse": "ладно, сделаем"
+  },
+  {
+    "Id": "7b4b8519-6578-4d13-9c01-f6e9a3352733",
+    "Title": "поблемы с оборудованием",
+    "Description": "не работают динамики",
+    "AuthorName": "Марина",
+    "AuthorEmail": "Capuka01@gmail.com",
+    "PhoneNumber": "88005553535",
+    "CreatedAt": "2026-06-08T09:43:49.5007027+03:00",
+    "Status": "New",
+    "Priority": "Normal",
+    "SupportResponse": ""
+  }
+]

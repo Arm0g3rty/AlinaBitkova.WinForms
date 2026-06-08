@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="Model.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="AlinaBitkova.Api/AlinaBitkova.Api.csproj" Id="f8f5a6aa-5442-47cf-baac-8cfe4f9f5f53" />
+  <Project Path="AlinaBitkova.WinForms/AlinaBitkova.WinForms.csproj" />
+</Solution>
